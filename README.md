@@ -98,7 +98,7 @@ npm run tauri dev
 
 ## 부록: 더 알아보기
 
-프로젝트 [WIKI 문서](https://github.com/heizence/SecureVault/wiki)에 들어가면 더 많은 내용을 볼 수 있습니다.
+프로젝트 [WIKI 문서](https://github.com/heizence/SecureVault/wiki/%EC%86%8C%EA%B0%9C:-Secure-Vault-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AC%B8%EC%84%9C)에 들어가면 더 많은 내용을 볼 수 있습니다.
 
 ### 1. 아키텍처 설계
 
